@@ -128,6 +128,7 @@ Future Improvements
 
 Author
 
-[Your Name]
+Ishaan Upponi
 Swift Student Challenge Submission
 Year: 2026
+
